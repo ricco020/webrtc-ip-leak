@@ -1,0 +1,15 @@
+{
+  "name": "webrtc-ip-leak",
+  "version": "1.0.0",
+  "description": "Tiny zero-dependency browser utility to detect IP addresses (local + public) leaked by the WebRTC stack — useful for privacy and VPN leak testing.",
+  "main": "index.js",
+  "type": "commonjs",
+  "files": ["index.js", "README.md", "LICENSE"],
+  "scripts": { "test": "node -e \"require('./index.js');console.log('ok')\"" },
+  "keywords": ["webrtc", "ip-leak", "privacy", "vpn", "rtcpeerconnection", "leak-test", "dns-leak", "anonymity"],
+  "homepage": "https://www.anonymflow.com/en/tools",
+  "repository": { "type": "git", "url": "git+https://github.com/ricco020/webrtc-ip-leak.git" },
+  "bugs": { "url": "https://github.com/ricco020/webrtc-ip-leak/issues" },
+  "author": "ricco020",
+  "license": "MIT"
+}
